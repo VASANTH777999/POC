@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.c0707c4f.css",
+    "main.js": "/static/js/main.da862e1c.js",
+    "static/media/logo.svg": "/static/media/logo.99ab26f976262a277942112cc288986e.svg",
+    "index.html": "/index.html",
+    "main.c0707c4f.css.map": "/static/css/main.c0707c4f.css.map",
+    "main.da862e1c.js.map": "/static/js/main.da862e1c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c0707c4f.css",
+    "static/js/main.da862e1c.js"
+  ]
+}

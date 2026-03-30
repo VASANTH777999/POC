@@ -1,0 +1,81 @@
+﻿
+> documentor-ai@0.1.0 build
+> react-scripts build
+
+Creating an optimized production build...
+Compiled with warnings.
+
+[eslint] 
+src\pages\AInizedDocResults.tsx
+  Line 9:8:     'SearchIcon' is defined but never used                                                                         @typescript-eslint/no-unused-vars
+  Line 10:8:    'AddIcon' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+  Line 13:8:    'PlayArrowOutlinedIcon' is defined but never used                                                              @typescript-eslint/no-unused-vars
+  Line 19:7:    'cleanHTML' is assigned a value but never used                                                                 @typescript-eslint/no-unused-vars
+  Line 63:9:    'navigate' is assigned a value but never used                                                                  @typescript-eslint/no-unused-vars
+  Line 64:51:   'initialSections' is assigned a value but never used                                                           @typescript-eslint/no-unused-vars
+  Line 64:82:   'passedOriginalHtml' is assigned a value but never used                                                        @typescript-eslint/no-unused-vars
+  Line 74:10:   'searchTerm' is assigned a value but never used                                                                @typescript-eslint/no-unused-vars
+  Line 74:22:   'setSearchTerm' is assigned a value but never used                                                             @typescript-eslint/no-unused-vars
+  Line 75:10:   'replaceTerm' is assigned a value but never used                                                               @typescript-eslint/no-unused-vars
+  Line 75:23:   'setReplaceTerm' is assigned a value but never used                                                            @typescript-eslint/no-unused-vars
+  Line 78:10:   'isSearchAccordionOpen' is assigned a value but never used                                                     @typescript-eslint/no-unused-vars
+  Line 78:33:   'setIsSearchAccordionOpen' is assigned a value but never used                                                  @typescript-eslint/no-unused-vars
+  Line 182:6:   React Hook useCallback has a missing dependency: 'fileName'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  Line 245:49:  Expected '===' and instead saw '=='                                                                            eqeqeq
+  Line 255:64:  Expected '===' and instead saw '=='                                                                            eqeqeq
+  Line 470:65:  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations                   no-mixed-operators
+  Line 470:96:  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations                   no-mixed-operators
+  Line 473:59:  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations                   no-mixed-operators
+  Line 473:90:  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations                   no-mixed-operators
+  Line 477:59:  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations                   no-mixed-operators
+  Line 477:90:  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations                   no-mixed-operators
+
+src\pages\DocumentorAI.tsx
+  Line 5:3:    'analyzeDocument' is defined but never used                                                                                           @typescript-eslint/no-unused-vars
+  Line 7:3:    'translate' is defined but never used                                                                                                 @typescript-eslint/no-unused-vars
+  Line 8:3:    'upload' is defined but never used                                                                                                    @typescript-eslint/no-unused-vars
+  Line 10:8:   'CustomCKEditor' is defined but never used                                                                                            @typescript-eslint/no-unused-vars
+  Line 12:8:   'mammoth' is defined but never used                                                                                                   @typescript-eslint/no-unused-vars
+  Line 13:8:   'PDFViewerModal' is defined but never used                                                                                            @typescript-eslint/no-unused-vars
+  Line 16:10:  'BsLightbulb' is defined but never used                                                                                               @typescript-eslint/no-unused-vars
+  Line 16:23:  'BsCheckAll' is defined but never used                                                                                                @typescript-eslint/no-unused-vars
+  Line 16:35:  'BsXCircle' is defined but never used                                                                                                 @typescript-eslint/no-unused-vars
+  Line 17:8:   'LanguageSearch' is defined but never used                                                                                            @typescript-eslint/no-unused-vars
+  Line 21:8:   'logo_img' is defined but never used                                                                                                  @typescript-eslint/no-unused-vars
+  Line 38:10:  'pdfData' is assigned a value but never used                                                                                          @typescript-eslint/no-unused-vars
+  Line 39:10:  'isPdfModalOpen' is assigned a value but never used                                                                                   @typescript-eslint/no-unused-vars
+  Line 41:22:  'setLoadingDoc' is assigned a value but never used                                                                                    @typescript-eslint/no-unused-vars
+  Line 51:10:  'language' is assigned a value but never used                                                                                         @typescript-eslint/no-unused-vars
+  Line 51:20:  'setLanguage' is assigned a value but never used                                                                                      @typescript-eslint/no-unused-vars
+  Line 74:9:   'extractSectionsFromBackend' is assigned a value but never used                                                                       @typescript-eslint/no-unused-vars
+  Line 95:9:   'editorConfiguration' is assigned a value but never used                                                                              @typescript-eslint/no-unused-vars
+  Line 139:9:  'handleSelectAll' is assigned a value but never used                                                                                  @typescript-eslint/no-unused-vars
+  Line 144:9:  'handleDeselectAll' is assigned a value but never used                                                                                @typescript-eslint/no-unused-vars
+  Line 149:9:  'fetchSuggestion' is assigned a value but never used                                                                                  @typescript-eslint/no-unused-vars
+  Line 219:6:  React Hook useEffect has missing dependencies: 'htmlData' and 'setDocumentModal'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+File sizes after gzip:
+
+  672.41 kB  build\static\js\main.da862e1c.js
+  41.19 kB   build\static\css\main.c0707c4f.css
+
+The bundle size is significantly larger than recommended.
+Consider reducing it with code splitting: https://goo.gl/9VhYWB
+You can also analyze the project dependencies: https://goo.gl/LeUzfb
+
+The project was built assuming it is hosted at /.
+You can control this with the homepage field in your package.json.
+
+The build folder is ready to be deployed.
+You may serve it with a static server:
+
+  npm install -g serve
+  serve -s build
+
+Find out more about deployment here:
+
+  https://cra.link/deployment
+

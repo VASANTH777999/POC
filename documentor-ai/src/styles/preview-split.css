@@ -1,0 +1,167 @@
+.preview-split-container {
+    display: flex;
+    width: 100%;
+    height: calc(100vh - 70px);
+    /* Height minus navbar */
+    background: white;
+    border-radius: 0;
+    overflow: hidden;
+    border: none;
+}
+
+.editor-dashboard-wrapper.preview-mode {
+    display: block !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+    /* Full width means no padding */
+    height: 100% !important;
+    width: 100% !important;
+}
+
+.results-middle-panel.full-width {
+    flex: 1;
+    width: 100vw;
+    background: white;
+}
+
+.preview-split-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: white;
+}
+
+.preview-split-left {
+    border-right: 1px solid #e5e7eb;
+}
+
+.preview-split-right {
+    border-left: none;
+}
+
+.preview-split-header {
+    padding: 16px 24px;
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.preview-split-header h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e293b;
+    text-align: center;
+}
+
+.preview-split-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 24px;
+    line-height: 1.6;
+    background: white;
+}
+
+/* Red underline for mistakes on the left */
+.preview-split-left .issue-highlight {
+    text-decoration: underline !important;
+    text-decoration-color: #ef4444 !important;
+    /* Tailwind red-500 */
+    text-decoration-thickness: 2px !important;
+    background: transparent !important;
+    color: inherit !important;
+}
+
+/* Green underline for changes on the right */
+.preview-split-right .correction-highlight {
+    text-decoration: underline !important;
+    text-decoration-color: #22c55e !important;
+    /* Tailwind green-500 */
+    text-decoration-thickness: 2px !important;
+}
+
+/* Pending changes on the right (yellow underline) */
+.preview-split-right .issue-highlight {
+    text-decoration: underline !important;
+    text-decoration-color: #eab308 !important;
+    /* Tailwind yellow-500 */
+    text-decoration-thickness: 2px !important;
+}
+
+.preview-split-divider {
+    width: 2px;
+    background: linear-gradient(to bottom, #e5e7eb 0%, #cbd5e1 50%, #e5e7eb 100%);
+    flex-shrink: 0;
+}
+
+/* Document Content Styling in Preview */
+.preview-split-body p {
+    margin-bottom: 12px;
+}
+
+.preview-split-body table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 16px 0;
+}
+
+.preview-split-body table td,
+.preview-split-body table th {
+    border: 1px solid #cbd5e1;
+    padding: 8px 12px;
+}
+
+.preview-split-body table th {
+    background-color: #f1f5f9;
+    font-weight: 600;
+}
+
+.preview-split-body img {
+    max-width: 100%;
+    height: auto;
+}
+
+.preview-split-body h1,
+.preview-split-body h2,
+.preview-split-body h3,
+.preview-split-body h4,
+.preview-split-body h5,
+.preview-split-body h6 {
+    margin-top: 24px;
+    margin-bottom: 12px;
+    color: #1e293b;
+}
+
+/* Scrollbar Styling for Preview Panels */
+.preview-split-body::-webkit-scrollbar {
+    width: 8px;
+}
+
+.preview-split-body::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+.preview-split-body::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.preview-split-body::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .preview-split-container {
+        flex-direction: column;
+    }
+
+    .preview-split-left {
+        border-right: none;
+        border-bottom: 2px solid #e5e7eb;
+    }
+
+    .preview-split-divider {
+        display: none;
+    }
+}

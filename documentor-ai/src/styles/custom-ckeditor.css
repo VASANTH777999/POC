@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+	--ck-content-font-family: 'Inter', sans-serif;
+	--ck-color-base-border: #e2e8f0;
+	--ck-color-toolbar-background: #ffffff;
+}
+
+.main-container {
+	font-family: var(--ck-content-font-family);
+	width: 100%;
+	/* Removed justify-content: center for safe centering on overflow */
+}
+
+.editor-container_document-editor {
+	border: none;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	/* Removed align-items: center for safe centering on overflow */
+}
+
+.editor-container_document-editor .editor-container__toolbar {
+	display: block;
+}
+
+.editor-container_document-editor .editor-container__menu-bar {
+	display: none;
+}
+
+.editor-container_document-editor .editor-container__editor-wrapper {
+	background: transparent;
+	width: 100%;
+	/* Removed justify-content: center for safe centering on overflow */
+	overflow: visible;
+	padding-bottom: 80px;
+	/* Added to prevent floating toolbar from obscuring bottom content */
+}
+
+.editor-container_document-editor .editor-container__editor {
+	margin: 0 auto;
+	/* Use margin auto for safe centering */
+	width: 100%;
+	max-width: 850px;
+	/* Removed justify-content: center for safe centering on overflow */
+}
+
+.editor-container_document-editor .editor-container__editor .ck.ck-editor__editable {
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 297mm;
+	padding: 40px 60px;
+	border: 1px solid #eef0f2;
+	background: #ffffff;
+	box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.04);
+	border-radius: 4px;
+	margin: 0;
+}
+
+/* Typography styles to match Figma */
+.ck-content h1 {
+	font-size: 24px;
+	font-weight: 700;
+	color: #1a1a1a;
+	margin-bottom: 24px;
+}
+
+.ck-content h2 {
+	font-size: 20px;
+	font-weight: 600;
+	color: #1a1a1a;
+	margin-top: 32px;
+	margin-bottom: 16px;
+}
+
+.ck-content h3 {
+	font-size: 18px;
+	font-weight: 600;
+	color: #1a1a1a;
+	margin-top: 24px;
+	margin-bottom: 12px;
+}
+
+.ck-content p {
+	font-size: 15px;
+	line-height: 1.6;
+	color: #333;
+	margin-bottom: 16px;
+}
+
+/* Selection and Highlight Colors */
+.issue-highlight {
+	transition: background 0.2s;
+	padding: 1px 0;
+}
+
+.issue-highlight-spelling {
+	text-decoration: underline wavy #ef4444;
+	background-color: rgba(239, 68, 68, 0.05);
+}
+
+.issue-highlight-grammar {
+	border-bottom: 2px solid #ef4444;
+	background-color: rgba(239, 68, 68, 0.05);
+}
+
+.issue-highlight-format {
+	border-bottom: 2px solid #3b82f6;
+	background-color: rgba(59, 130, 246, 0.05);
+}
+
+.issue-highlight.focused {
+	background-color: rgba(124, 58, 237, 0.1);
+	border-bottom-width: 3px;
+}
+
+/* Floating Toolbar Styles */
+.floating-toolbar-container {
+	position: fixed;
+	bottom: 30px;
+	left: 50%;
+	transform: translateX(-50%);
+	background: white;
+	border: 1px solid #eef0f2;
+	border-radius: 12px;
+	box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+	padding: 4px 8px;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	z-index: 1000;
+}
+
+/* Reset CKEditor Toolbar Styles to fit in container */
+.floating-toolbar-container .ck.ck-toolbar {
+	background: transparent;
+	border: none;
+	box-shadow: none;
+	padding: 0;
+}
+
+.floating-toolbar-container .ck.ck-toolbar__items {
+	flex-wrap: nowrap;
+}
+
+/* Hide the default word count label if needed, or style it */
+.editor_container__word-count {
+	position: static;
+	/* Reset fixed position as it is now in flex container */
+	background: transparent;
+	color: #94a3b8;
+	font-size: 13px;
+	font-weight: 500;
+	padding: 0 8px;
+	white-space: nowrap;
+}
+
+/* AI Assist Button */
+.ai-assist-btn {
+	background: white;
+	border: 1px solid #e2e8f0;
+	color: #7c3aed;
+	/* Purple color */
+	font-weight: 500;
+	font-size: 13px;
+	padding: 6px 12px;
+	border-radius: 6px;
+	cursor: pointer;
+	transition: all 0.2s;
+	white-space: nowrap;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.ai-assist-btn:hover {
+	background: #f8fafc;
+	border-color: #7c3aed;
+	color: #6d28d9;
+}
+
+.toolbar-divider {
+	width: 1px;
+	height: 20px;
+	background: #e2e8f0;
+	margin: 0 4px;
+}
+
+
+loading_spinner.css .loading-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 300px;
+	text-align: center;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.spinner-wrapper {
+	position: relative;
+	width: 140px;
+	height: 140px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.spinner-svg {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	transform: rotate(-90deg);
+}
+
+.ring-outer {
+	fill: none;
+	stroke: #21059e6b;
+	stroke-width: 1;
+}
+
+.ring-inner {
+	fill: none;
+	stroke: #21059e6b;
+	stroke-width: 1;
+}
+
+.orbiting-arc {
+	fill: none;
+	stroke: #2690d6;
+	stroke-width: 4;
+	stroke-linecap: round;
+	stroke-dasharray: 70 210;
+	filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.281));
+	animation: orbit 2s linear infinite;
+}
+
+.spinner-content {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	color: #2d3436;
+	z-index: 1;
+}
+
+.loading-label {
+	font-size: 14px;
+	letter-spacing: 2px;
+	opacity: 0.9;
+	margin-bottom: 4px;
+	color: #21059e;
+	font-weight: bold;
+	font-weight: 700;
+
+}
+
+.percentage-value {
+	font-size: 28px;
+	font-weight: bold;
+	color: #0000007e;
+}
+
+.loading-status {
+	margin-top: 24px;
+	font-size: 14px;
+	color: #6b1a1a;
+	opacity: 0.7;
+	animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes orbit {
+	0% {
+		stroke-dashoffset: 280;
+	}
+
+	100% {
+		stroke-dashoffset: 0;
+	}
+}
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+	}
+
+	to {
+		opacity: 0.7;
+	}
+}
+
+.loading-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	background: none;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 9999;
+	backdrop-filter: blur(3px);
+}

@@ -1,0 +1,48 @@
+.page-selection-container {
+  max-width: 800px;
+  margin: 0 auto 16px;
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.page-item {
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-preview {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  max-height: 60px;
+  overflow: hidden;
+  position: relative;
+  margin-top: 8px;
+}
+
+.page-preview::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 70%;
+  height: 1.2em;
+  background: linear-gradient(to right, transparent, #f5f5f5);
+}
+
+.selected .page-preview::after {
+  background: linear-gradient(to right, transparent, #e3f2fd);
+}
+
+.selection-indicator .MuiChip-root {
+  font-size: 0.7rem;
+  height: 20px;
+}
+
+.MuiCardActions-root {
+  padding: 16px;
+}

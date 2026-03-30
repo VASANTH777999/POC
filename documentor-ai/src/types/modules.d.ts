@@ -1,0 +1,14 @@
+declare module '@mui/material';
+declare module '@mui/material/Dialog';
+declare module '@mui/material/DialogTitle';
+declare module '@mui/material/DialogContent';
+declare module '@mui/material/DialogActions';
+declare module '@mui/material/Button';
+declare module '@mui/material/Typography';
+declare module '@mui/material/Badge';
+declare module '@mui/material/IconButton';
+declare module '@mui/material/Popover';
+declare module '@mui/material/List';
+declare module '@mui/material/ListItem';
+declare module '@mui/material/ListItemText';
+declare module '@azure/msal-browser';
